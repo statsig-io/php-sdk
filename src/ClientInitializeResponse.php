@@ -103,7 +103,7 @@ class ClientInitializeResponse
         }
 
         $value = $result['value'];
-        if (count($value) == 0) {
+        if (count($value) === 0) {
             $result['value'] = (object)[];
         }
 
@@ -137,7 +137,7 @@ class ClientInitializeResponse
         }
 
         $value = $result['value'];
-        if (count($value) == 0) {
+        if (count($value) === 0) {
             $result['value'] = (object)[];
         }
 
